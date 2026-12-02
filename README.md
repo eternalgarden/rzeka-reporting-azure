@@ -11,7 +11,7 @@ The client side lives in the rzeka repository as the optional package
 `EternalGarden.Rzeka.Reporting`. It knows nothing about Azure: it sends JSON to an HTTP
 endpoint.
 
-Built as a learning project, with an AI assistant as pair programmer.
+Built as a learning project, with an AI assistant as pair programmer (not vibecoded, instead used as a teacher).
 
 ## Architecture
 
